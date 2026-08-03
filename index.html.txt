@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Yara ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="hearts"></div>
+
+<div id="welcome">
+
+<h1>🎉 Happy Birthday 🎉</h1>
+
+<h2>Yara Maysa Law</h2>
+
+<p>A little surprise made especially for you ❤️</p>
+
+<button id="openBtn">
+🎁 Open Your Surprise
+</button>
+
+</div>
+
+<div id="main" class="hidden">
+
+<header>
+
+<h1>Happy Birthday, Yara ❤️</h1>
+
+<p class="subtitle">
+Today is all about you.
+</p>
+
+</header>
+
+<section class="gallery">
+
+<img src="photo1.jpg" alt="Photo 1">
+
+<img src="photo2.jpg" alt="Photo 2">
+
+</section>
+
+<section class="message">
+
+<h2>💌 A Special Message</h2>
+
+<p>
+
+Dear Yara,
+
+I hope today brings you endless happiness,
+beautiful memories,
+good health,
+and lots of love.
+
+May every dream you have come true.
+
+Keep smiling,
+keep shining,
+and never stop being the amazing person you are.
+
+Happy Birthday! ❤️
+
+</p>
+
+</section>
+
+<section class="video">
+
+<a
+href="https://youtu.be/CJf8YlvB8MA?si=L3ks1ROkxz-WufID"
+target="_blank">
+
+<button>
+
+▶ Watch Your Birthday Surprise
+
+</button>
+
+</a>
+
+</section>
+
+<section class="birthday">
+
+🎂 Born on <strong>8 August 2001</strong>
+
+</section>
+
+<footer>
+
+Made with ❤️ by <strong>Zouhair Rika</strong>
+
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
